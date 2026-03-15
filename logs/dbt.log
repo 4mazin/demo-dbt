@@ -1,0 +1,29 @@
+[0m16:15:01.761674 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203ADF0D460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203B0596810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203B0AEDF70>]}
+
+
+============================== 16:15:01.761674 | d9b24cd0-8641-4c6f-839e-58617b30ebce ==============================
+[0m16:15:01.761674 [info ] [MainThread]: Running with dbt=1.11.6
+[0m16:15:01.777496 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'use_colors': 'True', 'write_json': 'True', 'printer_width': '80', 'no_print': 'None', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\DELL\\.dbt', 'invocation_command': 'dbt init demo_dbt', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m16:15:01.809262 [debug] [MainThread]: Starter project path: D:\anaconda3\Lib\site-packages\dbt\include\starter_project
+[0m16:15:01.825329 [info ] [MainThread]: 
+Your new dbt project "demo_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:15:01.825329 [info ] [MainThread]: Setting up your profile.
+[0m16:15:31.452386 [info ] [MainThread]: Profile demo_dbt written to C:\Users\DELL\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m16:15:31.452386 [debug] [MainThread]: Command `dbt init` succeeded at 16:15:31.452386 after 30.02 seconds
+[0m16:15:31.452386 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203ADF0D460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203B15082C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203AFB753A0>]}
+[0m16:15:31.452386 [debug] [MainThread]: Flushing usage events
+[0m16:15:32.224480 [debug] [MainThread]: An error was encountered while trying to flush usage events
